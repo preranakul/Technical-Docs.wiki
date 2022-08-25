@@ -6,6 +6,10 @@
 2. [Introduction](#Introduction)
 
 3. [What Is Blockchain?](#What-Is-Blockchain)
+   3a. Features
+   3b. History
+4. [Bitcoin](#Bitcoin)
+  
 
 ## Is this for you?
 
@@ -46,7 +50,7 @@ A newly formed block will contain (point to) Hash of the previous block, which i
 ![This is block diagram of blockchain](https://github.com/preranakul/Technical-Docs/blob/main/Slide1.jpg)
 
 
-
+###Features
 
 
 The newly occurred transactions are combined  or clubbed togather to form a block. Once a block is formed, it needs to be added to the chain.
