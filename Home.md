@@ -5,7 +5,7 @@
 
 2. [Introduction](#Introduction)
 
-3. [What Is Blockchain?](#What-Is-Blockchain?)
+3. [What Is Blockchain?](#What-Is-Blockchain)
 
 ## Is this for you?
 
