@@ -41,7 +41,7 @@ I am hopeful if you are reading this you will find it useful and comprehensive. 
 As a name suggests, it is a chain of Blocks. The Blocks contain transactions, that take place in the native currency of that blockchain. Generally, these transactions happen between two entities. 
 Let's say on the beach you pay an ice-cream seller $5 and buy an ice-cream. Here is a transaction your amount gets reduced by $5 and the icecream seller gets richer by $5. 
 How are these blocks chained? The blocks are connected through the 'Hash' of the block. We will get to know "what is Hash? How is it calculated?" in the following topics. For the time being, let us just understand that each block has a 'Hash' and is a unique value that no other block will have. You can consider unique value as your email address or thumbprints. 
-A newly formed block will contain (point to) Hash of the previous block, which in turn will contain the Hash of its previous block and so on. The first block in the blockchain will not have PrevHash value as there is no block before it. This is called Genesis block.
+A newly formed block will contain (point to) Hash of the previous block, which in turn will contain the Hash of its previous block and so on. The first block, Genesis block, in the blockchain will not have PrevHash value as there is no block before.
 
 ![This is block diagram of blockchain](https://github.com/preranakul/Technical-Docs/blob/main/Slide1.jpg)
 
