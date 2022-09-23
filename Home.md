@@ -52,30 +52,6 @@ A newly formed block will contain (point to) Hash of the previous block, which i
 
 ### 3a. History
 The first decentralized blockchain was conceptualized in 2008, by Satoshi Nakamoto, a person or a group of people, whose identity is not yet public. They implemented blockchain with Bitcoin as its native cryptocurrency, the first transactable Cryptocurrency, with highest market cap. 
-This
+
   
 
-###Features
-
-
-The newly occurred transactions are combined  or clubbed togather to form a block. Once a block is formed, it needs to be added to the chain.
-The nodes do the necessary calculations to prove that the block is valid.
-If the block is valid then only it can added to the chain. Here the poin
-Ter is prevHash, i.e., Hash of the previous block.
-A node which adds the block to the chain receives newly created coins, this is called mining.
-Once the block is created, it is broadcasted to other nodes in the network. 
-Other node will validate the transactions once they are valid, the nodes accept the block. Which means they will add the next block with the prevhash set to the current block. 
-
-
-Blockchain was first implemented by an entity named Satoshi Nakamoto in 2009. Bitcoin, a Peer to Peer digital currency, is the first transactable Cryptocurrency , is its first and the most popular use case. So we will see the bitcoin implementation and know/ learn about blockchain Technology.    
-Let’s know about few important terms
-Peers : Crypto accounts participating in the transactions
-Native currency: every blockchain technology will have its own currency in which transactions take place, here Bitcoin is native currency
-Hash : it is predefined sized value, Hash is calculated applying Hashing algorithm (like SHA 256) on a chunk of data, here the Transactions
-prevHash: Hash of the previous block.
-Merkel Tree: (add a diagram)
-Each transaction is hashed, two neighboring transactions are rehashed , the structure forms Merkel tree
-Merkel Root or Hash Root : Final hash of all the hashes of the transactions
-Mining: A reward generated for the node which adds a block to the chain
-POW- Proof of work
-Asymmetric Cryptography: private/ public key.
