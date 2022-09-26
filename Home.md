@@ -6,7 +6,7 @@
 2. [Introduction](#Introduction)
 
 3. [What Is Blockchain?](#What-Is-Blockchain)  
-   3a. History 
+   3a. Histor    
    3b. Features 
 4. [Bitcoin](#Bitcoin)
   
