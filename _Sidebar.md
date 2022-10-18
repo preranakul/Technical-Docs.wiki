@@ -1,7 +1,7 @@
-[Blockchain Technology Knowledge Bank](#https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology-Knowledge-Bank) 
+[Blockchain Technology Knowledge Bank](https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology-Knowledge-Bank) 
 
-[Is this for you?](#https://github.com/preranakul/Technical-Docs/wiki/Is-this-for-you%3F) 
+[Is this for you?](https://github.com/preranakul/Technical-Docs/wiki/Is-this-for-you%3F) 
 
-[Introduction](#https://github.com/preranakul/Technical-Docs/wiki/Introduction) 
+[Introduction](https://github.com/preranakul/Technical-Docs/wiki/Introduction) 
 
-[Blockchain2](#https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
+[Blockchain2](https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
