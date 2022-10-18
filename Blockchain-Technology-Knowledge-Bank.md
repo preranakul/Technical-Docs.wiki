@@ -5,6 +5,6 @@
 
 2. [Introduction](https://github.com/preranakul/Technical-Docs/wiki/Introduction)
 
-3. [Blockchain](https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
+3. [Blockchain Technology](https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
   
 
