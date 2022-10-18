@@ -11,17 +11,6 @@ An Internet search will pop up, “A Blockchain is a distributed, decentralized,
 Knowledge of its essential elements and features is necessary to understand blockchain technology.
 
 
-## 3b. Features
-The basic features of Blockchain are as follows:
-* Public Ledger
-* Hashing algorithms
-* Key Pairs
-* Asymmetric Cryptography
-* Merkel Tree
-* Nonce
-* Immutability
-* Add only Blocks
-
 ### Blockchain
 
 As the name suggests, it is a chain of Blocks. The Blocks contain transactions done using the native currency of that blockchain. Generally, these transactions happen between two entities. The blocks are timestamped and append-only. They cannot be deleted or inserted, or modified.
