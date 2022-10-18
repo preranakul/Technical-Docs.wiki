@@ -3,7 +3,7 @@
 ## Table Of Contents
 1. [Is this for you?](https://github.com/preranakul/Technical-Docs/wiki/Is-this-for-you%3F)
 
-2. [Introduction](#Introduction)
+2. [Introduction]()
 
 3. [What Is Blockchain?](#What-Is-Blockchain)  
    
