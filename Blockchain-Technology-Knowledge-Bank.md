@@ -5,10 +5,6 @@
 
 2. [Introduction](https://github.com/preranakul/Technical-Docs/wiki/Introduction)
 
-3. [What Is Blockchain?](#What-Is-Blockchain)  
-   
-4. [Bitcoin](#Bitcoin)
-
-5. [Blockchain2](https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
+3. [Blockchain](https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
   
 
