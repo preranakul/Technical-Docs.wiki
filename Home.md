@@ -9,4 +9,4 @@ My teenage sons are NFT followers, interested in online gaming and Metaverse. In
 
 Though advancing exponentially, it's yet to reach its true potential; though the number of businesses accepting Cryptos is increasing, it has yet to be taken into the mainstream worldwide. It will grow and flourish if more people, developers, businesses, and communities know about it and work towards strengthening it. This thought inspired me to give my little contribution. I am creating this material with beginners, Crypto enthusiasts in mind and have tried to keep it simple and easy to understand. 
 
-I am hopeful that you will find it valuable and comprehensive if you are reading this. Thank you
+I am hopeful that you will find it valuable and comprehensive.
