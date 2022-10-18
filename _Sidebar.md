@@ -4,4 +4,4 @@
 
 [Introduction](https://github.com/preranakul/Technical-Docs/wiki/Introduction) 
 
-[Blockchain2](https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
+[Blockchain Technology](https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
