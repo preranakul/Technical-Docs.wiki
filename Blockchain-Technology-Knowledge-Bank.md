@@ -1,7 +1,7 @@
 
 
 ## Table Of Contents
-1. [Is this for you?](#Is-this-for-you?)
+1. [Is this for you?](https://github.com/preranakul/Technical-Docs/wiki/Is-this-for-you%3F)
 
 2. [Introduction](#Introduction)
 
