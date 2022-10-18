@@ -1,4 +1,4 @@
-### History
+## History
 
 The first decentralized blockchain was conceptualized in 2008, by Satoshi Nakamoto, a person or a group of people, whose identity is not yet public. They implemented blockchain with Bitcoin as its native cryptocurrency, the first transactable Cryptocurrency. The first successful Bitcoin transaction took almost two years, where 10,000 BTCs were paid for two pizzas. In 2010 the cost of Bitcoin was about $0.01. Gradually, Bitcoin started gaining momentum, and other Cryptocurrencies, called Altcoins, started emerging. Most of these Altcoins used Bitcoin's source code as their base code. Therefore in our next few sections, whatever we learn about Blockchain, we are referring to the 'Bitcoin' blockchain. 
 
