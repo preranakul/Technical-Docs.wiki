@@ -9,7 +9,7 @@
    3a. History    
    3b. Features 
 4. [Bitcoin](#Bitcoin)
-5. [Blockchain2] (https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
+5. [Blockchain2](https://github.com/preranakul/Technical-Docs/wiki/Blockchain-Technology)
   
 
 ## Is this for you?
